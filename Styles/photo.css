@@ -1,0 +1,19 @@
+.container:hover{
+    .name{
+        opacity: 1;
+        transition: all ease 0.5s;
+        bottom: 15%;
+    }
+    .gradient{
+        opacity: 1;
+        bottom: 0;
+        transition: all ease 0.5s;
+    }
+}
+
+.main::-webkit-scrollbar{
+    display: none;
+}
+.main::-webkit-scrollbar-thumb{
+    display: none;
+}
